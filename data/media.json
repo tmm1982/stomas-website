@@ -1,6 +1,25 @@
 {
   "episodes": [
     {
+      "id": "cancer-sucks-podcast-27",
+      "date": "2026-11-30",
+      "language": "en",
+      "title": "The Cancer Sucks Podcast",
+      "label": "PODCAST · 30. NOVEMBER 2026 · AUF ENGLISCH",
+      "summary": "In Folge 27 spricht Thomas mit Jay und Adrienne über seine Erfahrungen mit einem seltenen Kehlkopfsarkom, die vollständige Kehlkopfentfernung, seine neue Stimme und die Gründung von STOMAS, um Patienten und Familien in ähnlichen Situationen zu unterstützen.",
+      "links": [
+        {
+          "url": "https://open.spotify.com/episode/2aDnrX4LKCPGECmLDzxJCH",
+          "label": "Auf Spotify anhören"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=T4Dt25g9hMM",
+          "label": "Auf YouTube ansehen"
+        }
+      ],
+      "translate": false
+    },
+    {
       "id": "vandreklubben-22",
       "date": "2026-10-27",
       "title": "Vandreklubben",
