@@ -5,7 +5,7 @@ description = "Kom med på Team STOMAS til Stafet For Livet Esbjerg 2027. Et åb
 kicker = "Stafet For Livet · Esbjerg · 2027"
 hero_title = "Mere end en stemme. Sammen om livet."
 hero_intro = "Vi går for dem, vi har mistet. For dem, der kæmper. Og for livet efter kræft. Alle kan være med – uanset alder, diagnose eller form."
-join_button = "Jeg vil være med"
+join_button = "Tilmeld dig Team STOMAS"
 sponsor_button = "Støt som virksomhed"
 tagline = "Ingen behøver gå langt. Det vigtigste er, at vi går sammen."
 stat_participants = "deltagere – vores mål"
@@ -18,17 +18,17 @@ sponsor_title = "Bliv sponsor for Team STOMAS"
 sponsor_intro = "Vi søger lokale virksomheder, som vil støtte indsamlingen, fællesskabet og oplysningen om livet med og efter kræft. Sponsorater aftales individuelt, og alle kontante donationer skal gå via de officielle indsamlingskanaler."
 sponsor_contact = "Kontakt os om sponsorat"
 official_info = "Stafet For Livet Esbjerg"
-prelaunch_notice = "Team STOMAS er under forberedelse. Stafet For Livet Esbjerg finder sted 28.–29. august 2027. Den generelle tilmelding åbner 15. december 2026; vi deler et direkte link til Team STOMAS, når holdet er oprettet."
+prelaunch_notice = "Stafet For Livet Esbjerg finder sted 28.–29. august 2027 i Vognsbølparken. Tilmeldingen til Team STOMAS er åben."
 interest_kicker = "Vær med fra starten"
 interest_title = "Vil du med på Team STOMAS?"
-interest_intro = "Meld din interesse, og fortæl os din foreløbige T-shirt-størrelse. Vi bruger oplysningerne til at planlægge holdet. Du skal også tilmelde dig officielt hos Kræftens Bekæmpelse, når holdet er oprettet."
-step_one = "TRIN 1 · NU"
+interest_intro = "Tilmeld dig officielt hos Kræftens Bekæmpelse. Hvis du også vil give os besked om din foreløbige T-shirt-størrelse, kan du bruge den separate, valgfrie formular herunder."
+step_one = "VALGFRIT · INTERESSE OG T-SHIRT"
 interest_step_title = "Meld din interesse hos STOMAS"
 interest_step_desc = "Udfyld felterne herunder, og send den mail, der åbner i din mailapp. Det giver os et overblik over interesserede og T-shirt-størrelser – men er ikke den officielle tilmelding."
-step_two = "TRIN 2 · FRA 15. DECEMBER 2026"
+step_two = "OFFICIEL TILMELDING"
 official_step_title = "Tilmeld dig officielt"
-official_step_desc = "Stafet For Livets tilmelding til 2027 åbner den 15. december 2026. Når Team STOMAS er oprettet på arrangørens hjemmeside, skal du selv tilmelde dig holdet dér."
-official_page_cta = "Se den officielle Stafet For Livet-side for Esbjerg"
+official_step_desc = "Team STOMAS er valgt på forhånd i Kræftens Bekæmpelses deltagerformular."
+official_page_cta = "Tilmeld dig Team STOMAS"
 official_warning_title = "Vigtigt: To forskellige ting"
 official_warning = "At sende en interessetilkendegivelse til STOMAS er ikke en officiel tilmelding eller en reservation af en T-shirt. Den officielle holdtilmelding og eventuelle deltagergebyrer håndteres af Kræftens Bekæmpelse. Esbjerg-stafetten afholdes 28.–29. august 2027."
 interest_form_title = "Skriv dig på interesselisten"
@@ -54,12 +54,13 @@ interest_submit = "Åbn mail med min interesse"
 email_handoff_message = "Din mailapp åbner nu. Husk at trykke Send i mailappen – ellers modtager vi ikke oplysningerne."
 interest_email_fallback = "Åbner mailappen ikke? Skriv direkte til"
 interest_not_registered = "Dette er kun en uforpligtende interessetilkendegivelse. Dit navn kommer først på den officielle deltagerliste, når du har tilmeldt dig via Kræftens Bekæmpelse."
+official_join_url = "https://www.cancer.dk/stafetforlivet/stafetter/esbjerg/deltager-tilmeld/?holdkode=20619"
 layout = "team-stomas"
 +++
 
 ## Et hold, hvor alle er velkomne
 
-Team STOMAS er et planlagt hold ved Stafet For Livet Esbjerg 2027. Vi samler kræftoverlevere, mennesker med senfølger, medrørende, familie, venner og alle andre, der vil støtte kræftsagen.
+Team STOMAS er et hold ved Stafet For Livet Esbjerg 2027. Vi samler kræftoverlevere, mennesker med senfølger, medrørende, familie, venner og alle andre, der vil støtte kræftsagen.
 
 Du behøver ikke have haft kræft, og du behøver ikke kunne løbe. En enkelt runde, en praktisk hjælpende hånd eller et bidrag betyder også noget.
 
@@ -75,13 +76,13 @@ STOMAS er skabt med udgangspunkt i personlige erfaringer med livet efter kræft 
 
 ## Sådan kan du være med
 
-**Gå eller løb:** Vær med på holdet, når den officielle tilmelding åbner. Vi hjælper med information og en fleksibel plan.
+**Gå eller løb:** Tilmeld dig holdet via knappen øverst på siden. Vi hjælper med information og en fleksibel plan.
 
 **Hjælp i holdbasen:** Du kan også støtte med koordinering, forplejning eller andre praktiske opgaver.
 
-**Støt eller sponsorer:** Virksomheder og privatpersoner er velkomne til at kontakte os. Donationer åbnes via arrangørernes officielle indsamlingssystem, når holdet er oprettet.
+**Støt eller sponsorer:** Virksomheder og privatpersoner er velkomne til at kontakte os. Eventuelle donationer går via arrangørernes officielle indsamlingssystem.
 
-**Vil du være med?** [Meld din interesse her](#interesse) med navn, e-mail og foreløbig T-shirt-størrelse. Du skal også **tilmelde dig officielt** hos Kræftens Bekæmpelse, når Team STOMAS er oprettet efter åbningen den 15. december 2026. Du behøver ikke oplyse noget om dit helbred.
+**Vil du være med?** [Tilmeld dig officielt hos Kræftens Bekæmpelse](https://www.cancer.dk/stafetforlivet/stafetter/esbjerg/deltager-tilmeld/?holdkode=20619). [Interesse og foreløbig T-shirt-størrelse](#interesse) kan du sende separat, hvis du har lyst. Du behøver ikke oplyse noget om dit helbred.
 
 ## Sponsormuligheder
 
